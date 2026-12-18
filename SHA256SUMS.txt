@@ -1,0 +1,2 @@
+﻿0a67767a71b883b0d6a1ee8fdbddeaef5a089f5bbb70001da20e947667ce3962  ZentyMedPQC.exe
+924940142150b2aa0221fc51076e525bd50bb9853ed73c70bbd18c675544a7fe  releases/ZentyMedPQC-v0.1.0-alpha.1-windows-x64.zip
